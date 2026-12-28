@@ -1,0 +1,9 @@
+{
+    "about_created_by": "Created by: Masa500",
+    "about_message": "A software for the creation of custom character mod for the game Yume Nikki",
+    "about_title" : "About Yume Nikki Character Swap",
+    "close_button_dialog": "    Close    ",
+    "error_mising_layer": "The frame doesn't exists.",
+    "error_mising_target_layer": "The layer is missing: ",
+    "error_no_sprite": "The sprite do not exists"
+}
