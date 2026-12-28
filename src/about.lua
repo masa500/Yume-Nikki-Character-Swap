@@ -1,5 +1,5 @@
-dofile 'src/properties.lua'
-dofile 'src/lang.lua'
+dofile 'properties.lua'
+dofile 'lang.lua'
 
 function about_dialog()
 	local dialog = Dialog{ title = lang_message('about_title')}

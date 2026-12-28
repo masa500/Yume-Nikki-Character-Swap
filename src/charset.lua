@@ -6,9 +6,10 @@ MainSprite = app.sprite
 Layer = nil
 Frame = nil
 TargetLayerName = "Custom Sprites"
+TargetGroupName = "Charset Group"
 TargetFrameNumber = 1
 
-function init()
+function charsetInit()
 
     local cel = nil
 
@@ -25,11 +26,13 @@ function init()
     local grid = MainSprite.gridBounds
     local tileW = grid.width
     local tileH = grid.height
+    local layers = {}
 
-    for _, charsetPage in ipairs(charset.pages) do
-        MainSprite:newLayer{name=charsetPage.name}
+    for index, charsetPage in ipairs(charset.pages) do
+        MainSprite:newLayer()
         local pageLayer = app.layer
         pageLayer.name = charsetPage.name
+        layers[index] = pageLayer
         local destCel = MainSprite:newCel(pageLayer, 1)
         for _, spriteSet in ipairs(charsetPage.SpriteSets) do
             for _, tile in ipairs(spriteSet.tiles) do
@@ -50,6 +53,17 @@ function init()
             end
         end
     end
+
+    local groupLayer = MainSprite:newGroup()
+    groupLayer.name = TargetGroupName
+
+    for _, selectedLayer in ipairs(layers) do
+        selectedLayer.parent = groupLayer
+    end
+  
+    app.range.layers = layers
+    app.command.ExportSpriteSheet{ui=true}
+    app.range:clear()
 
     app.refresh()
 end

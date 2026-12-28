@@ -2,8 +2,11 @@
     "about_created_by": "Creado por: Masa500",
     "about_message": "Un software para la creacion de personajes personalizados como mod para el juego de Yume Nikki",
     "about_title": "Sobre Yume Nikki Character Swap",
+    "aseprite_version_error": "Este script requiere una version mayor o igual a v{0} de aseprite.",
+    "aseprite_version_suberror": "Version desactualizada de aseprite.",
     "close_button_dialog": "    Cerrar    ",
     "error_mising_layer": "El frame no existe.",
     "error_mising_target_layer": "No se encontró la capa: ",
-    "error_no_sprite": "No existe Sprite"
+    "error_no_sprite": "No existe Sprite",
+    "export_title": "Cambiar Sprites"
 }
