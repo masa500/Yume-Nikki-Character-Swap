@@ -27,3 +27,7 @@ function init(plugin)
 		end
 	}
 end
+
+function exit(plugin)
+
+end
